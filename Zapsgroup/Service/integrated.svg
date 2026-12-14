@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 430 430">
+  <!-- Generator: Adobe Illustrator 29.8.2, SVG Export Plug-In . SVG Version: 2.1.1 Build 3)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: none;
+      }
+
+      .st1 {
+        mix-blend-mode: multiply;
+        opacity: .5;
+      }
+
+      .st2 {
+        isolation: isolate;
+      }
+
+      .st3 {
+        clip-path: url(#clippath-1);
+      }
+
+      .st4 {
+        fill: #39d5ff;
+      }
+
+      .st5 {
+        fill: #00c0ff;
+      }
+
+      .st6 {
+        fill: #3a3347;
+        fill-opacity: 0;
+        stroke: #6ce0ff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 7px;
+      }
+
+      .st7 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="st0" width="430" height="430"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <rect class="st0" width="430" height="430"/>
+    </clipPath>
+  </defs>
+  <g class="st2">
+    <g id="Layer_1">
+      <g class="st7">
+        <g class="st3">
+          <g>
+            <path class="st6" d="M305,395v-45M245,395v-45M125,395v-45M185,395v-45"/>
+            <path class="st6" d="M395,125h-45M395,185h-45M395,305h-45M395,245h-45"/>
+            <path class="st6" d="M35,125h45M35,185h45M35,305h45M35,245h45"/>
+            <path class="st6" d="M305,35v45M245,35v45M125,35v45M185,35v45"/>
+            <g>
+              <path class="st5" d="M100,80c-11,0-20,9-20,20v230c0,11,9,20,20,20h230c11,0,20-9,20-20V100c0-11-9-20-20-20H100Z"/>
+              <g class="st1">
+                <path class="st4" d="M80,100c0-11,9-20,20-20h25c-11,0-20,9-20,20v230c0,11,9,20,20,20h-25c-11,0-20-9-20-20V100Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
